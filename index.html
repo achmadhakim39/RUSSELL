@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F1 Racing | Motorsport World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    background: #111;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #e10600;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    color: #e10600;
+    font-style: italic;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e10600;
+}
+
+/* HERO */
+.hero {
+    min-height: 520px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #080808 10%, transparent 100%),
+    linear-gradient(0deg, #080808, transparent 50%),
+    url("https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    font-weight: 900;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
+    color: #e10600;
+}
+
+.hero p {
+    color: #ddd;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #e10600;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+    color: #e10600;
+}
+
+/* GENERAL SECTION */
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+    border-left: 5px solid #e10600;
+    padding-left: 15px;
+}
+
+/* RACE CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #171717;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #e10600;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    color: #e10600;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.5;
+}
+
+/* SCHEDULE */
+.schedule {
+    background: #111;
+}
+
+.race {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 12px;
+    background: #202020;
+    border-left: 4px solid #e10600;
+    border-radius: 5px;
+}
+
+.race span {
+    color: #aaa;
+}
+
+/* STANDINGS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #171717;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background: #e10600;
+}
+
+tr:hover {
+    background: #292929;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+    border-top: 2px solid #e10600;
+}
+
+footer span {
+    color: #e10600;
+}
+
+/* RESPONSIVE */
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 65px 7%;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .race {
+        flex-direction: column;
+    }
+
+    th, td {
+        padding: 10px 7px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">F1 RACING</div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#teams">TEAMS</a>
+        <a href="#schedule">SCHEDULE</a>
+        <a href="#standings">STANDINGS</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>FEEL THE <span>SPEED.</span></h1>
+
+        <p>
+            Welcome to the world of Formula 1.
+            Discover racing teams, legendary drivers,
+            race schedules, and the excitement
+            of motorsport.
+        </p>
+
+        <a href="#teams" class="btn">
+            EXPLORE F1
+        </a>
+    </div>
+</div>
+
+<!-- TEAMS -->
+<section id="teams">
+    <h2 class="section-title">F1 RACING TEAMS</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=600"
+                 alt="Red racing car">
+            <div class="card-content">
+                <h3>SCUDERIA FERRARI</h3>
+                <p>Famous Italian motorsport team.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+                 alt="Performance car">
+            <div class="card-content">
+                <h3>RED BULL RACING</h3>
+                <p>Known for speed and innovation.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600"
+                 alt="Sport car">
+            <div class="card-content">
+                <h3>MERCEDES</h3>
+                <p>A team with a remarkable racing history.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="schedule" id="schedule">
+
+    <h2 class="section-title">RACE SCHEDULE</h2>
+
+    <div class="race">
+        <div>
+            <h3>AUSTRALIAN GRAND PRIX</h3>
+            <span>Melbourne, Australia</span>
+        </div>
+        <strong>ROUND 01</strong>
+    </div>
+
+    <div class="race">
+        <div>
+            <h3>JAPANESE GRAND PRIX</h3>
+            <span>Suzuka, Japan</span>
+        </div>
+        <strong>ROUND 02</strong>
+    </div>
+
+    <div class="race">
+        <div>
+            <h3>MONACO GRAND PRIX</h3>
+            <span>Monte Carlo, Monaco</span>
+        </div>
+        <strong>ROUND 03</strong>
+    </div>
+
+</section>
+
+<!-- STANDINGS -->
+<section id="standings">
+
+    <h2 class="section-title">DRIVER STANDINGS</h2>
+
+    <table>
+        <tr>
+            <th>POS</th>
+            <th>DRIVER</th>
+            <th>TEAM</th>
+            <th>PTS</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Driver A</td>
+            <td>Ferrari</td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Driver B</td>
+            <td>Mercedes</td>
+            <td>85</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Driver C</td>
+            <td>Red Bull</td>
+            <td>75</td>
+        </tr>
+
+    </table>
+
+    <p style="color:#aaa; margin-top:12px;">
+        *Contoh data latihan, bukan klasemen resmi.
+    </p>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">ABOUT FORMULA 1</h2>
+
+    <p style="line-height:1.9; color:#bbb;">
+        Formula 1 is one of the most exciting motorsport
+        competitions in the world. It combines advanced
+        technology, engineering, teamwork, and incredible
+        driving skills.
+    </p>
+
+    <br>
+
+    <button class="btn" onclick="showMessage()">
+        LEARN MORE
+    </button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2 class="logo">F1 RACING</h2>
+
+    <p>Unofficial fan-made F1 website.</p>
+
+    <p>© 2026 F1 Racing Project | Created for Learning</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Welcome to the exciting world of Formula 1!");
+}
+</script>
+
+</body>
+</html>
